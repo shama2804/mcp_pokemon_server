@@ -1,0 +1,72 @@
+{
+  "pikachu": {
+    "type": ["electric"],
+    "stats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 90
+    },
+    "abilities": ["static", "lightning-rod"],
+    "moves": [
+      {"name": "Thunderbolt", "type": "electric", "power": 90, "category": "special"},
+      {"name": "Quick Attack", "type": "normal", "power": 40, "category": "physical"},
+      {"name": "Iron Tail", "type": "steel", "power": 100, "category": "physical"},
+      {"name": "Thunder Wave", "type": "electric", "status_effect": "paralysis"}
+    ],
+    "evolution_chain": ["Pichu", "Pikachu", "Raichu"]
+  },
+  "charizard": {
+    "type": ["fire", "flying"],
+    "stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "special_attack": 109,
+      "special_defense": 85,
+      "speed": 100
+    },
+    "abilities": ["blaze", "solar power"],
+    "moves": [
+      {"name": "Flamethrower", "type": "fire", "power": 90, "category": "special"},
+      {"name": "Dragon Claw", "type": "dragon", "power": 80, "category": "physical"}
+    ],
+    "evolution_chain": ["Charmander", "Charmeleon", "Charizard"]
+  },
+  "bulbasaur": {
+    "type": ["grass", "poison"],
+    "stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 45
+    },
+    "abilities": ["overgrow", "chlorophyll"],
+    "moves": [
+      {"name": "Vine Whip", "type": "grass", "power": 45, "category": "physical"},
+      {"name": "Tackle", "type": "normal", "power": 40, "category": "physical"}
+    ],
+    "evolution_chain": ["Bulbasaur", "Ivysaur", "Venusaur"]
+  },
+  "squirtle": {
+    "type": ["water"],
+    "stats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "special_attack": 50,
+      "special_defense": 64,
+      "speed": 43
+    },
+    "abilities": ["torrent", "rain dish"],
+    "moves": [
+      {"name": "Water Gun", "type": "water", "power": 40, "category": "special"},
+      {"name": "Tackle", "type": "normal", "power": 40, "category": "physical"}
+    ],
+    "evolution_chain": ["Squirtle", "Wartortle", "Blastoise"]
+  }
+}
